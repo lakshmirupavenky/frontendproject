@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+          text-decoration:none;
+          padding:0px;
+          margin:0px;
+          box-sizing:border-box;
+       }
+       :root{
+        --text-color:#fff;
+        --btn-color:#59b2f4;
+        --second-bg-color:#262b40;
+        --first-bg-color:#191f36;
+       }
+       .header{
+        display:flex;
+        justify-content:space-between;
+        min-width:100vw;
+        background-color:var(--first-bg-color);
+        padding:1rem 9%;
+        border:2px solid white;
+        position:fixed;
+       }
+       .header a{
+        color:var(--text-color);
+       }
+       .navbar{
+        display:flex;
+        justify-content:space-around;
+        width:45%;
+       }
+       .logo{
+        font-weight:700;
+        font-size:1.6rem;
+       }
+       .navbar a{
+        font-weight:800;
+        font-size:1rem;
+       }
+       .about{
+        height:100vh;
+        width:100vw;
+        padding:15rem 10%;
+        display:flex;
+        justify-content:center;
+        gap:7rem;
+        background-color:var(--second-bg-color);
+        color:white;
+       }
+       .image img{
+        height: 300px;
+        width:300px;
+        border:2px solid var(--btn-color);
+        padding:2px;
+        border-radius:1rem;
+       }
+       .head{
+        font-weight:800;
+        font-size:2.7rem;
+        margin-bottom:10px;
+       }
+       h2 span{
+        color:var(--btn-color);
+       }
+       .fd{
+           font-size:1.8rem;
+           font-weight:700; 
+           margin-bottom:10px;
+       }
+       .content p{
+        font-weight: 600;
+        margin-bottom: 23px;
+        }
+        .content{
+            padding:30px 0px 0px 0px;
+        }
+        .btn{
+            display:inline-block;
+            height:2.2remrem;
+            width:7rem;
+            border:2px solid none;
+            box-shadow: 0 0 1rem var(--btn-color);
+            color:blue;
+            padding:10px;
+            background-color: var(--btn-color);
+            border-radius:1.1rem ;
+        }
+        .btn:hover{
+            box-shadow:none;
+        }
+</style>
+</head>
+<body>
+    <header class="header">
+       <a href="" class="logo">Portfolio</a> 
+       <nav class="navbar">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+       </nav>
+    </header>
+    <section class="about">
+        <div class="image">
+            <img src="C:\Users\Admin\OneDrive\Desktop\html\pic.html.jpeg">
+        </div>
+          <div class="content">
+              <h2 class="head">About <span>Me</span></h2>
+              <h3 class="fd">Frontend Develeoper</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique facere fugit culpa pariatur autem rem,
+                distinctio id error laboriosam ex officiis doloribus veritatis qui, numquam iusto repudiandance quis dignissimos quo! 
+                </p>
+                <a href="" class="btn">Read more</a>
+          </div>
+       </div>
+    </section>
